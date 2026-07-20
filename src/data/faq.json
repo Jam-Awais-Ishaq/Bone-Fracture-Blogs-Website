@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What is MedVision AI?",
+    "answer": "MedVision AI is an AI-powered healthcare platform that helps detect bone fractures from medical images using deep learning."
+  },
+  {
+    "id": 2,
+    "question": "How accurate is the AI model?",
+    "answer": "The model is trained on medical datasets and provides highly accurate predictions, but it is intended to assist healthcare professionals rather than replace them."
+  },
+  {
+    "id": 3,
+    "question": "Can I upload my X-ray image?",
+    "answer": "Yes. Future versions of MedVision AI will allow secure X-ray uploads for AI-assisted analysis."
+  },
+  {
+    "id": 4,
+    "question": "Is my medical data secure?",
+    "answer": "Yes. User privacy and medical data security are among our highest priorities."
+  },
+  {
+    "id": 5,
+    "question": "Is MedVision AI free to use?",
+    "answer": "The basic platform is free for educational and research purposes."
+  }
+]

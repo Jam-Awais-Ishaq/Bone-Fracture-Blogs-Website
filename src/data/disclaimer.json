@@ -1,0 +1,22 @@
+{
+  "title": "Medical Disclaimer",
+  "lastUpdated": "20 July 2026",
+  "sections": [
+    {
+      "heading": "No Medical Advice",
+      "content": "The AI predictions and information provided by MedVision AI are for educational and research purposes only."
+    },
+    {
+      "heading": "Professional Consultation",
+      "content": "Always consult a qualified healthcare professional before making medical decisions."
+    },
+    {
+      "heading": "Accuracy",
+      "content": "Although we strive for high accuracy, AI predictions may not always be correct."
+    },
+    {
+      "heading": "Research Platform",
+      "content": "This platform is intended to demonstrate AI research in medical imaging."
+    }
+  ]
+}

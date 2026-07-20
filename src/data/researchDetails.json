@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "slug": "bone-fracture-detection",
+    "title": "Bone Fracture Detection Using Deep Learning",
+    "author": "Muhammad Owais Ishaq",
+    "date": "July 2026",
+    "category": "Medical AI",
+    "image": "../../public/images/blogs/bone2.png",
+
+    "overview": "This research focuses on detecting bone fractures from X-ray images using Convolutional Neural Networks (CNN). The goal is to assist healthcare professionals by providing faster and more accurate diagnosis.",
+
+    "objectives": [
+      "Detect bone fractures automatically using AI.",
+      "Reduce diagnosis time for radiologists.",
+      "Improve fracture detection accuracy.",
+      "Support hospitals with intelligent diagnostic tools."
+    ],
+
+    "dataset": "MURA (Musculoskeletal Radiographs Dataset)",
+
+    "accuracy": "98.4%",
+
+    "technologies": [
+      "React",
+      "Node.js",
+      "TensorFlow",
+      "OpenCV",
+      "Python"
+    ],
+    
+  "paper": "/papers/bone-fracture-detection.pdf",
+  "readingTime": "8 min read",
+  "tags": [
+    "AI",
+    "CNN",
+    "Medical Imaging",
+    "Deep Learning"
+  ]
+}
+  
+]

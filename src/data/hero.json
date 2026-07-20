@@ -1,0 +1,30 @@
+{
+  "title": "AI-Powered Bone Fracture Detection",
+  "subtitle": "Advancing healthcare through Artificial Intelligence, Medical Imaging, and Deep Learning Research.",
+  "description": "Explore cutting-edge research in bone fracture detection, computer vision, and medical imaging with modern AI technologies.",
+
+  "image": "../../public/images/blogs/bone1.png",
+
+  "buttons": {
+    "primary": "Explore Research",
+    "secondary": "Read Blogs"
+  },
+
+  "stats": [
+    {
+      "id": 1,
+      "number": "10+",
+      "title": "Research Topics"
+    },
+    {
+      "id": 2,
+      "number": "100+",
+      "title": "Articles"
+    },
+    {
+      "id": 3,
+      "number": "5+",
+      "title": "AI Models"
+    }
+  ]
+}

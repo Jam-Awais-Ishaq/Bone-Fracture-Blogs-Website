@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "title": "Contact MedVision AI",
+    "subtitle": "Have questions about AI Healthcare, Medical Imaging, or our research? We'd love to hear from you.",
+    "image": "../../public/images/contact/contact.png"
+  },
+
+  "contactInfo": {
+    "title": "Contact Information",
+
+    "email": "contact@medvisionai.com",
+
+    "phone": "+92 300 1234567",
+
+    "address": "Lahore, Punjab, Pakistan",
+
+    "image": "../../public/images/blogs/bone1.png"
+  },
+
+  "form": {
+    "title": "Send us a Message",
+
+    "description": "Fill out the form below and our team will get back to you as soon as possible.",
+
+    "button": "Send Message"
+  }
+}

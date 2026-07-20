@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "number": 100,
+    "suffix": "+",
+    "title": "Research Articles"
+  },
+  {
+    "id": 2,
+    "number": 15,
+    "suffix": "+",
+    "title": "AI Models"
+  },
+  {
+    "id": 3,
+    "number": 10,
+    "suffix": "+",
+    "title": "Research Projects"
+  },
+  {
+    "id": 4,
+    "number": 5000,
+    "suffix": "+",
+    "title": "Monthly Visitors"
+  }
+]

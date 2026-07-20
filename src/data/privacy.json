@@ -1,0 +1,26 @@
+{
+  "title": "Privacy Policy",
+  "lastUpdated": "20 July 2026",
+  "sections": [
+    {
+      "heading": "Information We Collect",
+      "content": "We may collect your name, email address, and any information you voluntarily provide through our contact forms."
+    },
+    {
+      "heading": "How We Use Your Information",
+      "content": "Your information is used to respond to inquiries, improve our services, and enhance your experience on MedVision AI."
+    },
+    {
+      "heading": "Data Security",
+      "content": "We implement appropriate security measures to protect your personal information from unauthorized access."
+    },
+    {
+      "heading": "Third-Party Services",
+      "content": "Our website may contain links to third-party services. We are not responsible for their privacy practices."
+    },
+    {
+      "heading": "Your Rights",
+      "content": "You may request access to, correction of, or deletion of your personal information by contacting us."
+    }
+  ]
+}

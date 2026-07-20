@@ -1,0 +1,31 @@
+{
+  "hero": {
+    "title": "About MedVision AI",
+    "subtitle": "Advancing Healthcare Through Artificial Intelligence, Deep Learning, and Medical Imaging.",
+    "image": "../../public/images/blogs/bone1.png"
+  },
+
+  "story": {
+    "title": "Our Story",
+    "description": "MedVision AI was created with a vision to make Artificial Intelligence accessible for healthcare research. Our platform focuses on medical imaging, computer vision, deep learning, and intelligent diagnostic technologies. We aim to bridge the gap between AI innovation and modern healthcare by providing educational resources, research publications, and cutting-edge insights for students, researchers, and healthcare professionals around the world.",
+    "image": "../../public/images/blogs/bone2.png"
+  },
+
+  "mission": {
+    "title": "Our Mission",
+    "description": "Our mission is to empower students, researchers, healthcare professionals, and AI enthusiasts by providing high-quality educational content, research resources, and practical knowledge in Artificial Intelligence, Medical Imaging, and Deep Learning. We strive to make advanced healthcare technologies more accessible and understandable for everyone.",
+    "image": "../../public/images/blogs/bone3.png"
+  },
+
+  "vision": {
+    "title": "Our Vision",
+    "description": "Our vision is to become a globally recognized platform for AI Healthcare research and innovation. We aspire to inspire the next generation of researchers and developers by promoting intelligent healthcare solutions that improve diagnosis, enhance medical decision-making, and contribute to better patient outcomes worldwide.",
+    "image": "../../public/images/blogs/bone1.png"
+  },
+
+  "cta": {
+    "title": "Building the Future of AI Healthcare",
+    "description": "Join MedVision AI and explore the future of Artificial Intelligence, Medical Imaging, and Deep Learning. Discover innovative research, educational resources, and modern healthcare technologies that are transforming the medical industry.",
+    "button": "Explore Research"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "hero": {
+    "title": "Research",
+    "subtitle": "Explore our AI-powered medical research projects."
+  },
+
+  "search": {
+    "placeholder": "Search research..."
+  },
+
+  "categories": [
+    {
+      "id": 1,
+      "name": "All"
+    },
+    {
+      "id": 2,
+      "name": "Bone Fracture"
+    },
+    {
+      "id": 3,
+      "name": "Brain Tumor"
+    },
+    {
+      "id": 4,
+      "name": "Pneumonia"
+    },
+    {
+      "id": 5,
+      "name": "Medical Imaging"
+    },
+    {
+      "id": 6,
+      "name": "Computer Vision"
+    },
+    {
+      "id": 7,
+      "name": "Deep Learning"
+    }
+  ]
+}

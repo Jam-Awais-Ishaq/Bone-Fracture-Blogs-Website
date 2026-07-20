@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "What is Bone Fracture Detection?",
+    "description": "Learn how Artificial Intelligence detects bone fractures using X-ray images and deep learning models.",
+    "image": "../../public/images/research/ChatGPT Image Jul 19, 2026, 07_48_57 PM.png",
+    "category": "Bone Fracture",
+    "date": "July 2026",
+    "author": "MedVision AI"
+  },
+  {
+    "id": 2,
+    "title": "Brain Tumor Detection Using AI",
+    "description": "Understand how CNN models classify brain tumors from MRI scans.",
+    "image": "../../public/images/research/ChatGPT Image Jul 19, 2026, 07_48_57 PM.png",
+    "category": "Brain Tumor",
+    "date": "July 2026",
+    "author": "MedVision AI"
+  },
+  {
+    "id": 3,
+    "title": "Medical Image Processing Explained",
+    "description": "Explore preprocessing, segmentation and enhancement techniques in medical imaging.",
+    "image": "../../public/images/research/ChatGPT Image Jul 19, 2026, 07_48_57 PM.png",
+    "category": "Medical Imaging",
+    "date": "July 2026",
+    "author": "MedVision AI"
+  },
+  {
+    "id": 4,
+    "title": "Deep Learning in Healthcare",
+    "description": "Discover how deep learning is transforming modern healthcare systems.",
+    "image": "../../public/images/research/ChatGPT Image Jul 19, 2026, 07_48_57 PM.png",
+    "category": "Deep Learning",
+    "date": "July 2026",
+    "author": "MedVision AI"
+  },
+  {
+    "id": 5,
+    "title": "Computer Vision for Medical Diagnosis",
+    "description": "How computer vision assists doctors in diagnosing diseases faster and more accurately.",
+    "image": "../../public/images/research/ChatGPT Image Jul 19, 2026, 07_48_57 PM.png",
+    "category": "Healthcare AI",
+    "date": "July 2026",
+    "author": "MedVision AI"
+  },
+  {
+    "id": 6,
+    "title": "Pneumonia Detection from Chest X-rays",
+    "description": "AI-powered chest X-ray analysis for early pneumonia detection.",
+    "image": "../../public/images/research/ChatGPT Image Jul 19, 2026, 07_48_57 PM.png",
+    "category": "Healthcare AI",
+    "date": "July 2026",
+    "author": "MedVision AI"
+  },
+  {
+  "id": 1,
+  "title": "Bone Fracture Detection",
+  "description": "Deep learning techniques for bone fracture detection using X-ray images.",
+  "image": "../../public/images/research/ChatGPT Image Jul 19, 2026, 07_48_57 PM.png",
+  "category": "Medical AI",
+  "author": "Muhammad Owais Ishaq",
+  "date": "July 2026",
+  "readingTime": "6 min read"
+}
+]

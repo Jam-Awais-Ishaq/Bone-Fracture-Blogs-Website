@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "slug": "bone-fracture-detection",
+    "title": "What is Bone Fracture Detection?",
+    "author": "MedVision AI",
+    "date": "20 July 2026",
+    "category": "Bone Fracture",
+    "image": "/images/blogs/bone-fracture.jpg",
+
+    "readingTime": "6 min read",
+
+    "pdf": "/papers/bone-fracture-detection.pdf",
+
+    "tags": [
+      "AI",
+      "Bone Fracture",
+      "Deep Learning",
+      "Medical Imaging",
+      "Healthcare"
+    ],
+
+    "overview": "Bone fracture detection is one of the most important applications of Artificial Intelligence in healthcare. Deep learning models analyze X-ray images and assist doctors in detecting fractures more accurately, reducing diagnosis time and improving patient outcomes.",
+
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "Artificial Intelligence is transforming modern healthcare by improving diagnostic accuracy and reducing human error. In bone fracture detection, AI systems analyze X-ray images and help healthcare professionals identify fractures quickly and efficiently."
+      },
+      {
+        "heading": "How AI Works",
+        "content": "Convolutional Neural Networks (CNNs) extract meaningful features from X-ray images. After training on thousands of labeled medical images, these models learn to distinguish between healthy bones and fractured bones with high accuracy."
+      },
+      {
+        "heading": "Benefits",
+        "content": "AI-assisted fracture detection offers several advantages including faster diagnosis, improved accuracy, reduced workload for radiologists, early treatment planning, and better patient care in emergency situations."
+      },
+      {
+        "heading": "Challenges",
+        "content": "Although AI models achieve excellent performance, challenges remain such as limited medical datasets, image quality variations, different fracture types, and ensuring the model generalizes well across hospitals and imaging devices."
+      },
+      {
+        "heading": "Future Scope",
+        "content": "Future AI healthcare systems will combine X-ray analysis with patient history, clinical reports, and other medical imaging techniques to provide intelligent decision support systems for doctors worldwide."
+      }
+    ]
+  }
+]

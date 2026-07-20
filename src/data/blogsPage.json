@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "title": "AI Healthcare Blog",
+    "subtitle": "Read the latest articles about Artificial Intelligence, Medical Imaging, Computer Vision and Healthcare Technology."
+  },
+
+  "search": {
+    "placeholder": "Search blogs..."
+  },
+
+  "categories": [
+    {
+      "id": 1,
+      "name": "All"
+    },
+    {
+      "id": 2,
+      "name": "Bone Fracture"
+    },
+    {
+      "id": 3,
+      "name": "Brain Tumor"
+    },
+    {
+      "id": 4,
+      "name": "Medical Imaging"
+    },
+    {
+      "id": 5,
+      "name": "Deep Learning"
+    },
+    {
+      "id": 6,
+      "name": "Healthcare AI"
+    }
+  ]
+}

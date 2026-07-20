@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "icon": "Scan",
+    "title": "Bone Fracture Detection",
+    "description": "Detect bone fractures from X-ray images using deep learning models."
+  },
+  {
+    "id": 2,
+    "icon": "Brain",
+    "title": "Brain Tumor Analysis",
+    "description": "Identify brain tumors accurately through MRI image processing."
+  },
+  {
+    "id": 3,
+    "icon": "Microscope",
+    "title": "Medical Image Analysis",
+    "description": "Analyze medical images using advanced AI and computer vision."
+  }
+]

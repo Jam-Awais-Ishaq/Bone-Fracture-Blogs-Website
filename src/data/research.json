@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Bone Fracture Detection",
+    "description": "AI-powered bone fracture detection using deep learning and X-ray image analysis.",
+    "image": "../../public/images/blogs/bone1.png",
+    "category": "Bone Fracture"
+  },
+  {
+    "id": 2,
+    "title": "Brain Tumor Detection",
+    "description": "Deep learning models for brain tumor classification using MRI scans.",
+    "image": "../../public/images/blogs/bone2.png",
+    "category": "Brain Tumor"
+  },
+  {
+    "id": 3,
+    "title": "Pneumonia Detection",
+    "description": "Detect pneumonia from chest X-ray images using advanced CNN models.",
+    "image": "../../public/images/blogs/bone3.png",
+    "category": "Pneumonia"
+  },
+  {
+    "id": 4,
+    "title": "Medical Image Processing",
+    "description": "Image enhancement, segmentation, preprocessing, and feature extraction techniques.",
+    "image": "../../public/images/blogs/bone1.png",
+    "category": "Medical Imaging"
+  },
+  {
+    "id": 5,
+    "title": "Computer Vision",
+    "description": "Modern computer vision techniques for intelligent healthcare applications.",
+    "image": "../../public/images/blogs/bone2.png",
+    "category": "Computer Vision"
+  },
+  {
+    "id": 6,
+    "title": "Deep Learning",
+    "description": "CNN, ResNet, EfficientNet, and Vision Transformers for medical diagnosis.",
+    "image": "../../public/images/blogs/bone3.png",
+    "category": "Deep Learning"
+  }
+]

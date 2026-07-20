@@ -1,0 +1,67 @@
+{
+  "company": {
+    "name": "MedVision AI",
+    "description": "An AI-powered healthcare research platform focused on medical imaging, deep learning, and intelligent diagnostic systems."
+  },
+
+  "quickLinks": [
+    {
+      "id": 1,
+      "title": "Home",
+      "path": "/"
+    },
+    {
+      "id": 2,
+      "title": "About",
+      "path": "/about"
+    },
+    {
+      "id": 3,
+      "title": "Research",
+      "path": "/research"
+    },
+    {
+      "id": 4,
+      "title": "Blogs",
+      "path": "/blogs"
+    },
+    {
+      "id": 5,
+      "title": "Contact",
+      "path": "/contact"
+    }
+    ,
+    {
+       "id": 6,
+  "title": "Privacy",
+  "path": "/privacy"
+},
+{
+   "id": 7,
+  "title": "Terms",
+  "path": "/terms"
+},
+{
+   "id": 8,
+  "title": "Disclaimer",
+  "path": "/disclaimer"
+}
+  ],
+
+  "research": [
+    {
+      "id": 1,
+      "title": "Bone Fracture Detection"
+    },
+    {
+      "id": 2,
+      "title": "Brain Tumor Detection"
+    },
+    {
+      "id": 3,
+      "title": "Pneumonia Detection"
+    }
+  ],
+
+  "copyright": "© 2026 MedVision AI. All Rights Reserved."
+}
